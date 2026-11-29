@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/trip-planner.css">
+</head>
+<body>
+    <!-- Navigation Placeholder -->
+    <header class="temp_nav">
+        <div class="logo_holder">
+            <img src="images/logoGold.png" alt="">
+            <ul>
+                <li><a href="">Trip Planner</a></li>
+                <li><a href="">About Us & Content</a></li>
+            </ul>
+        </div>
+        <section class="hero-banner">
+            <h1>Plan Your Dream Journey</h1>
+            <p>Customize your Sri Lankan adventure based on your preferred destinations, dates, and budget.</p>
+        </section>
+    </header>
+    <main>
+        <div class="container">
+            <div class="card">
+                <div class="lable">
+                    <h2 class="section-title">Create Your Itinerary</h2>
+                    <p class="subtitle">Fill in your preferences below to generate a personalized travel plan.</p>
+                </div>
+                <div class="form">
+                    <form id="formTrip">
+                        <div class="destination">
+                            <label for="destination">Select Primary Destination</label>
+                            <select id="destination">
+                                <option value="">-- Choose a Destination --</option>
+                                <option value="Sigiriya">Sigiriya (Historical & Cultural)</option>
+                                <option value="Ella">Ella (Mountains & Hiking)</option>
+                                <option value="Galle">Galle Fort (Coastal & Heritage)</option>
+                                <option value="Mirissa">Mirissa (Beaches & Whale Watching)</option>
+                                <option value="Kandy">Kandy (Cultural & Religious)</option>
+                                <option value="Yala">Yala National Park (Wildlife Safari)</option>
+                                <option value="Nuwara Eliya">Nuwara Eliya (Tea Plantations & Hills)</option>
+                                <option value="Anuradhapura">Anuradhapura (Ancient Ruins)</option>  
+                            </select>
+                        </div>
+                        <div class="form_row">
+                            <div class="StartDate">
+                                <label for="startDate">Start Date</label>
+                                <input type="date" id="start" required>
+                            </div>
+                            <div class="EndDate">
+                                <label for="endDate">End Date</label>
+                                <input type="date" id="end" required>
+                            </div>
+                        </div>
+                        <div class="form_row">
+                            <div class="noTravellers">
+                                <label for="NoOfTravellers">No of Travellers</label>
+                                <input type="number" id="Travellers" min="1" max="20" value="2" required>
+                            </div>
+                            <div class="budget">
+                                <label for="budgetLevel">Estimated Budget Level</label>
+                                <select id="Budget" required>
+                                    <option value="Budget">Budget ($50 - $80 / day)</option>
+                                    <option value="Mid-Range" selected>Mid-Range ($100 - $180 / day)</option>
+                                    <option value="Luxury">Luxury ($250+ / day)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button">Generate Suggested Itinerary</button>
+                    </form>
+                </div>
+
+            </div>
+            <div class="result_card">
+                <img src="images/map.jpg" alt="await">
+                <div class="result_text">
+                    <h2>Your Custom Plan Awaits</h2>
+                    <p>Select your destination, travel dates, and budget on the left to view a day-by-day suggested itinerary and cost estimate.</p>            </div>
+                </div>
+            </div>
+    </main>
+    <footer></footer>
+
+</body>
+</html>
