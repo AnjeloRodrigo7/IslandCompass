@@ -108,7 +108,7 @@ main{
 }
 .text p{
     color: black; 
-    font-size: 1.2rem;
+    font-size: 1rem;
 }
 
 /*mission----vision*/
@@ -118,7 +118,7 @@ main{
     grid-template-columns: 1fr 1fr;
 }
 .mission_vision p{
-    font-size: 1.2rem;
+    font-size: 1rem;
 }
 .mission,
 .vision{
@@ -156,8 +156,8 @@ main{
 .contact_form textarea,
 .contact_form input{
     padding: 12px 14px;
-    border: 1px solid black
-    border-radius: 7px;
+    border: 1px solid black;
+    border-radius: 1rem;
     font-size: 1rem;
     color: var(--text-dark-navy);
 }
@@ -182,7 +182,7 @@ main{
 }
 .contact_header p{
     color: var(--text-grey);
-    font-size: 1.2rem;
+    font-size: 1rem;
 }
 .details{
     display: grid;
@@ -214,4 +214,62 @@ main{
 }
 .form_row{
     display: grid;
+}
+@media (max-width: 768px) {
+    .logo_holder {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 12px 16px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero-banner {
+        padding: 40px 16px;
+    }
+
+    .hero-banner h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        padding: 1.25rem;
+        gap: 1.5rem;
+    }
+
+    .story,
+    .mission_vision,
+    .contact_us {
+        grid-template-columns: 1fr;
+    }
+
+    .story {
+        padding: 1.25rem;
+    }
+
+    .story img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .mission,
+    .vision,
+    .contact_information,
+    .contact_form {
+        padding: 1.25rem;
+    }
+
+    .indetails {
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    .information p {
+        font-size: 1rem;
+        word-break: break-word;
+    }
 }
