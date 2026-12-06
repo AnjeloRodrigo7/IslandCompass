@@ -3,24 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/trip-planner.css">
+    <title>Trip Planner | IslandCompass</title>
+    <link rel="stylesheet" href="CSS/trip-planner.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/components.css">
+    <link rel="icon" type="image/png" href="assets/images/logo/islandcompass-icon.png">
+    
 </head>
 <body>
-    <!-- Navigation Placeholder -->
-    <header class="temp_nav">
-        <div class="logo_holder">
-            <img src="images/logoGold.png" alt="">
-            <ul>
-                <li><a href="">Trip Planner</a></li>
-                <li><a href="">About Us & Content</a></li>
-            </ul>
-        </div>
-        <section class="hero-banner">
-            <h1>Plan Your Dream Journey</h1>
+<div id="site-header-placeholder"></div>
+    <section class="page-hero is-center" aria-labelledby="page-title">
+        <div class="page-hero-inner">
+            <h1 id="page-title">Plan Your Dream Journey</h1>
             <p>Customize your Sri Lankan adventure based on your preferred destinations, dates, and budget.</p>
-        </section>
-    </header>
+        </div>
+    </section>
     <main>
         <div class="container">
             <div class="card">
@@ -68,13 +70,14 @@
                                 </select>
                             </div>
                         </div>
-                        <button type="button">Generate Suggested Itinerary</button>
+                        <button type="button" id="tripGo">Generate Suggested Itinerary</button>
+                        <p id="tripMsg" role="alert" style="margin-top:.8rem;color:#b5392b;font-size:.9rem"></p>
                     </form>
                 </div>
 
             </div>
-            <div class="result_card">
-                <img src="images/map.jpg" alt="await">
+            <div class="result_card" id="tripResult">
+                <img src="assets/images/backgrounds/map.jpg" alt="await">
                 <div class="result_text">
                     <h2>Your Custom Plan Awaits</h2>
                     <p>Select your destination, travel dates, and budget on the left to view a day-by-day suggested itinerary and cost estimate.</p>            </div>
@@ -83,5 +86,9 @@
     </main>
     <footer></footer>
 
+<div id="site-footer-placeholder"></div>
+<script src="JS/main.js" defer></script>
+<script src="JS/data.js" defer></script>
+<script src="JS/trip-planner.js" defer></script>
 </body>
 </html>
