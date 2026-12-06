@@ -1,0 +1,26 @@
+/* IslandCompass shared design system */
+:root {
+  --primary-color: #0b1933;
+  --secondary-color: #D4AF65;
+  --background-color: #F8F7F2;
+  --text-color: #172238;
+  --light-text: #777777;
+  --white: #FFFFFF;
+  --heading-font: "Playfair Display", Georgia, serif;
+  --body-font: "Poppins", Arial, sans-serif;
+  --content-width: 1200px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  background: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.65;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+.container { width: min(90%, var(--content-width)); margin-inline: auto; }
+:focus-visible { outline: 3px solid var(--secondary-color); outline-offset: 3px; }

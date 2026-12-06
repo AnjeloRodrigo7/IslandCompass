@@ -22,15 +22,15 @@ This project is developed as a **frontend web development project** using HTML, 
 - Promote Sri Lanka's cultural heritage, natural beauty and tourism.
 - Provide useful information about tourist attractions and travel experiences.
 - Help travellers explore destinations based on their interests.
-- Offer a simple and interactive trip planning interface.
-- Create a responsive and user friendly website accessible across different devices.
+- Offer a simple and interactive trip-planning interface.
+- Create a responsive and user-friendly website accessible across different devices.
 
 ---
 
 ## ✨ Main Features
 
 ### 1. Home Page
-- Attractive landing page with a Sri Lankan travel themed hero section.
+- Attractive landing page with a Sri Lankan travel-themed hero section.
 - Destination search interface.
 - Popular tourist destinations.
 - Featured travel experiences.
@@ -112,27 +112,53 @@ The website aims to provide a consistent visual experience across all pages and 
 ```text
 IslandCompass/
 │
-IslandCompass-main/
-├── assets/
-│   └── images/
-│       ├── backgrounds/
-│       ├── destinations/
-│       ├── experiences/
-│       └── logo/
+├── index.html
+├── destinations.html
+├── experiences.html
+├── trip-planner.html
+├── about.html
+├── contact.html
+│
+├── destination-details/
+│   ├── ella.html
+│   ├── sigiriya.html
+│   ├── galle.html
+│   ├── kandy.html
+│   └── mirissa.html
+│
 ├── components/
 │   ├── navbar.html
 │   └── footer.html
-├── CSS/
+│
+├── css/
 │   ├── style.css
-│   ├── components.css
-│   └── page stylesheets...
-├── JS/
+│   ├── navbar.css
+│   ├── footer.css
+│   ├── home.css
+│   ├── destinations.css
+│   ├── destination-details.css
+│   ├── experiences.css
+│   ├── trip-planner.css
+│   └── about.css
+│
+├── js/
 │   ├── main.js
-│   └── home.js
-├── index.html
-|
-└── other HTML pages...
-|
+│   ├── home.js
+│   ├── destinations.js
+│   ├── destination-details.js
+│   ├── experiences.js
+│   ├── trip-planner.js
+│   └── contact.js
+│
+├── assets/
+│   ├── images/
+│   │   ├── backgrounds/
+│   │   ├── destinations/
+│   │   ├── experiences/
+│   │   └── logo/
+│   │
+│   └── icons/
+│
 └── README.md
 ```
 
@@ -195,7 +221,7 @@ code .
 
 ## 🌿 Git Workflow and Collaboration
 
-The team follows a branch based development workflow to manage contributions and maintain the project.
+The team follows a branch-based development workflow to manage contributions and maintain the project.
 
 ### Main Branch
 
@@ -220,6 +246,21 @@ git add .
 git commit -m "Add homepage sections"
 git push origin feature/home-page
 ```
+
+---
+
+## 🚀 Future Improvements
+
+Potential future enhancements include:
+
+- Interactive map integration.
+- Multilingual support (Sinhala, Tamil and English).
+- More destination information and travel guides.
+- Weather information for destinations.
+- Additional travel itineraries.
+- Enhanced search and filtering capabilities.
+
+---
 
 ## 📄 Project Scope
 

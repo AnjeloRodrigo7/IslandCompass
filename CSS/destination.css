@@ -1,0 +1,9 @@
+/* Destinations page (tiles, chips and search come from ui.css) */
+.info-section { background: var(--mist); }
+.info-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; }
+.info-item { background: #fff; border-radius: 16px; padding: 1.5rem; box-shadow: 0 10px 26px rgba(11,25,51,.07); scroll-margin-top: 1.5rem; }
+.info-item h3 { font-family: var(--heading-font); font-weight: 500; font-size: 1.4rem; color: var(--navy); margin: 0 0 .5rem; }
+.info-item p { margin: 0 0 1rem; color: #4b5870; font-size: .95rem; }
+.info-item a { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--gold); }
+.info-item a:hover { color: #7a5c14; }
+.tile[hidden] { display: none; }

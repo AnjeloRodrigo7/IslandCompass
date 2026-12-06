@@ -1,0 +1,28 @@
+/* Destination detail pages */
+.detail-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.crumbs { font-size: .9rem; color: #b9c4d8 !important; margin-bottom: 1rem !important; }
+.crumbs a { color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(212,175,101,.45); }
+.crumbs span { margin: 0 .35rem; opacity: .6; }
+.facts { list-style: none; margin: 1.6rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.facts li { border: 1px solid rgba(212,175,101,.55); color: #f1e3c0; border-radius: 999px; padding: .3rem .9rem; font-size: .85rem; }
+.detail-photo { margin: 0; justify-self: end; width: min(100%, 440px); border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0, 0, 0, .3); }
+.detail-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+
+.detail-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1.6rem; align-items: start; }
+.detail-main, .detail-side { display: grid; gap: 1.6rem; min-width: 0; }
+.info { background: #fff; border-radius: 16px; padding: clamp(1.3rem, 3vw, 2rem); box-shadow: 0 10px 26px rgba(11,25,51,.07); }
+.info h2 { font-family: var(--heading-font); font-weight: 500; font-size: 1.5rem; color: var(--navy); margin: 0 0 .6rem; }
+.info p { margin: 0; color: #3b475c; }
+.todo { margin: 0; padding: 0; list-style: none; display: grid; gap: .7rem; }
+.todo li { position: relative; padding-left: 1.6rem; color: #3b475c; }
+.todo li::before { content: ""; position: absolute; left: 0; top: .55em; width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--gold); }
+.info.cta { background: var(--navy); }
+.info.cta h2 { color: #fff; }
+.info.cta p { color: #c9d2e2; margin-bottom: 1.2rem; }
+.detail-back { margin-top: 2rem; }
+.detail-back a { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--gold); }
+
+@media (max-width: 860px) {
+  .detail-hero, .detail-grid { grid-template-columns: 1fr; }
+  .detail-photo { justify-self: start; width: min(100%, 360px); }
+}
