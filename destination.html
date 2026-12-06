@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | IslandCompass</title>
+    <meta name="description" content="Browse eight Sri Lankan destinations by type and by the month you plan to travel.">
+    <meta name="theme-color" content="#0B1933">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/components.css">
+    <link rel="stylesheet" href="CSS/ui.css">
+    <link rel="stylesheet" href="CSS/destination.css">
+    <link rel="icon" type="image/png" href="assets/images/logo/islandcompass-icon.png">
+</head>
+<body>
+<div id="site-header-placeholder"></div>
+
+<main id="main">
+    <section class="page-hero is-center" aria-labelledby="dest-hero">
+        <div class="page-hero-inner">
+            <h1 id="dest-hero">Eight places worth the journey</h1>
+            <p>Sri Lanka is a beautiful island with many wonderful tourist destinations. Discover unforgettable places and experience the beauty, culture and history of our country.</p>
+            <p style="margin-top:1.6rem"><a class="btn btn-gold" href="#destinations">Browse destinations</a></p>
+        </div>
+    </section>
+
+    <section class="page-section" id="destinations" aria-labelledby="dest-title">
+        <div class="container">
+            <header class="section-head">
+                <h2 id="dest-title">Popular destinations</h2>
+                <p>Search the island, narrow by type, or pick the month you are travelling and we will put the places in season first.</p>
+            </header>
+
+            <form class="finder" id="finder" role="search" autocomplete="off">
+                <label class="finder-search">
+                    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 4 4"/></svg>
+                    <span class="sr-only">Search destinations</span>
+                    <input type="search" id="q" name="q" maxlength="60" placeholder="Search by place, region or type">
+                </label>
+                <div class="chips" id="categoryChips" role="group" aria-label="Filter by type"><button class="chip" type="button" data-value="" aria-pressed="true">All</button><button class="chip" type="button" data-value="Beach" aria-pressed="false">Beaches</button><button class="chip" type="button" data-value="Historical" aria-pressed="false">Historical Sites</button><button class="chip" type="button" data-value="Mountain" aria-pressed="false">Mountains &amp; Hills</button><button class="chip" type="button" data-value="Wildlife" aria-pressed="false">Wildlife &amp; Nature</button><button class="chip" type="button" data-value="Religious" aria-pressed="false">Religious Places</button><button class="chip" type="button" data-value="Cultural" aria-pressed="false">Cultural Attractions</button></div>
+                <div class="months" id="monthPills" role="group" aria-label="Month of travel"><button class="month" type="button" data-month="1" aria-pressed="false">Jan</button><button class="month" type="button" data-month="2" aria-pressed="false">Feb</button><button class="month" type="button" data-month="3" aria-pressed="false">Mar</button><button class="month" type="button" data-month="4" aria-pressed="false">Apr</button><button class="month" type="button" data-month="5" aria-pressed="false">May</button><button class="month" type="button" data-month="6" aria-pressed="false">Jun</button><button class="month" type="button" data-month="7" aria-pressed="false">Jul</button><button class="month" type="button" data-month="8" aria-pressed="false">Aug</button><button class="month" type="button" data-month="9" aria-pressed="false">Sep</button><button class="month" type="button" data-month="10" aria-pressed="false">Oct</button><button class="month" type="button" data-month="11" aria-pressed="false">Nov</button><button class="month" type="button" data-month="12" aria-pressed="false">Dec</button></div>
+            </form>
+
+            <p class="result-line" id="resultLine" aria-live="polite">8 destinations</p>
+            <div class="dest-grid" id="destGrid">
+            <a class="tile" href="details-Sigiriya.html" data-category="Historical" data-order="0" data-months="12,1,2,3,4" data-search="sigiriya a fifth-century palace on top of a granite rock. cultural triangle historical king kashyapa built his fortress on a massive rock in the 5th century. climb past the mirror wall and the frescoes to a summit with views across the jungle.">
+                <img src="assets/images/destinations/Sigiriya.jpg" alt="Sigiriya" loading="lazy" decoding="async">
+                <div class="tile-body">
+                    <div class="tile-cat">Historical, Cultural Triangle</div>
+                    <h3>Sigiriya</h3>
+                    <p class="tile-tag">A fifth-century palace on top of a granite rock.</p>
+                    <div class="tile-meta"><span>Best: December to April</span><span>From LKR 16,500 a day</span></div>
+                </div>
+            </a>
+            <a class="tile" href="details-Ella.html" data-category="Mountain" data-order="1" data-months="1,2,3" data-search="ella tea hills, waterfalls and the famous train ride. hill country mountain a small hill town known for mountain views, waterfalls and one of the most scenic railway journeys in asia.">
+                <img src="assets/images/destinations/Ella.jpg" alt="Ella" loading="lazy" decoding="async">
+                <div class="tile-body">
+                    <div class="tile-cat">Mountain, Hill Country</div>
+                    <h3>Ella</h3>
+                    <p class="tile-tag">Tea hills, waterfalls and the famous train ride.</p>
+                    <div class="tile-meta"><span>Best: January to March</span><span>From LKR 14,400 a day</span></div>
+                </div>
+            </a>
+            <a class="tile" href="details-Galle.html" data-category="Historical" data-order="2" data-months="11,12,1,2,3,4" data-search="galle fort dutch ramparts, a lighthouse and sunsets over the sea. south coast historical a living fort on the southern coast, famous for colonial architecture, its lighthouse and the walk along the sea-facing walls.">
+                <img src="assets/images/destinations/Galle_Fort.jpg" alt="Galle Fort" loading="lazy" decoding="async">
+                <div class="tile-body">
+                    <div class="tile-cat">Historical, South Coast</div>
+                    <h3>Galle Fort</h3>
+                    <p class="tile-tag">Dutch ramparts, a lighthouse and sunsets over the sea.</p>
+                    <div class="tile-meta"><span>Best: November to April</span><span>From LKR 18,000 a day</span></div>
+                </div>
+            </a>
+            <a class="tile" href="details-mirissa.html" data-category="Beach" data-order="3" data-months="11,12,1,2,3,4" data-search="mirissa whale watching, surf and a long curve of beach. south coast beach a laid-back coastal town with beautiful beaches and ocean views, and one of the best places on the island to go out looking for whales.">
+                <img src="assets/images/destinations/mirissa.jpg" alt="Mirissa" loading="lazy" decoding="async">
+                <div class="tile-body">
+                    <div class="tile-cat">Beach, South Coast</div>
+                    <h3>Mirissa</h3>
+                    <p class="tile-tag">Whale watching, surf and a long curve of beach.</p>
+                    <div class="tile-meta"><span>Best: November to April</span><span>From LKR 15,600 a day</span></div>
+                </div>
+            </a>
+            <a class="tile" href="details-Nuwara-Eliya.html" data-category="Mountain" data-order="4" data-months="2,3,4" data-search="nuwara eliya cool air, tea estates and a taste of little england. hill country mountain nicknamed little england for its cool climate, colonial buildings and rolling green tea hills.">
+                <img src="assets/images/destinations/Nuwara%20elliya.jpg" alt="Nuwara Eliya" loading="lazy" decoding="async">
+                <div class="tile-body">
+                    <div class="tile-cat">Mountain, Hill Country</div>
+                    <h3>Nuwara Eliya</h3>
+                    <p class="tile-tag">Cool air, tea estates and a taste of Little England.</p>
+                    <div class="tile-meta"><span>Best: February to April</span><span>From LKR 16,500 a day</span></div>
+                </div>
+            </a>
+            <a class="tile" href="details-Yala.html" data-category="Wildlife" data-order="5" data-months="2,3,4,5,6,7" data-search="yala national park one of the highest leopard densities in the world. south-east wildlife a wildlife park of scrub, lagoons and rocky outcrops with leopards, elephants and a long bird list.">
+                <img src="assets/images/destinations/Yala_National_Park_web.jpg" alt="Yala National Park" loading="lazy" decoding="async">
+                <div class="tile-body">
+                    <div class="tile-cat">Wildlife, South-East</div>
+                    <h3>Yala National Park</h3>
+                    <p class="tile-tag">One of the highest leopard densities in the world.</p>
+                    <div class="tile-meta"><span>Best: February to July</span><span>From LKR 19,500 a day</span></div>
+                </div>
+            </a>
+            <a class="tile" href="details-Anuradhapura.html" data-category="Religious" data-order="6" data-months="5,6,7,8,9" data-search="anuradhapura sri lanka&#x27;s first capital, and still a place of pilgrimage. north central religious an ancient city of monasteries, dagobas and sacred sites that served as the island&#x27;s first capital.">
+                <img src="assets/images/destinations/Anuradapura.jpg" alt="Anuradhapura" loading="lazy" decoding="async">
+                <div class="tile-body">
+                    <div class="tile-cat">Religious, North Central</div>
+                    <h3>Anuradhapura</h3>
+                    <p class="tile-tag">Sri Lanka&#x27;s first capital, and still a place of pilgrimage.</p>
+                    <div class="tile-meta"><span>Best: May to September</span><span>From LKR 13,500 a day</span></div>
+                </div>
+            </a>
+            <a class="tile" href="details-Kandy.html" data-category="Cultural" data-order="7" data-months="12,1,2,3,4" data-search="kandy home of the temple of the sacred tooth relic. hill country cultural a cultural city around a lake in the hills, known for its traditions, dance and the temple of the tooth.">
+                <img src="assets/images/destinations/Kandy.jpg" alt="Kandy" loading="lazy" decoding="async">
+                <div class="tile-body">
+                    <div class="tile-cat">Cultural, Hill Country</div>
+                    <h3>Kandy</h3>
+                    <p class="tile-tag">Home of the Temple of the Sacred Tooth Relic.</p>
+                    <div class="tile-meta"><span>Best: December to April</span><span>From LKR 15,000 a day</span></div>
+                </div>
+            </a>
+            </div>
+            <div class="empty" id="destEmpty" hidden>
+                <h3>No places match that search</h3>
+                <p>Try a shorter word, or clear the filters to see all eight destinations.</p>
+                <button class="btn btn-navy" type="button" id="clearFilters">Clear filters</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section info-section" aria-labelledby="info-title">
+        <div class="container">
+            <header class="section-head">
+                <h2 id="info-title">Destination information</h2>
+                <p>Explore more about the popular tourist destinations of Sri Lanka.</p>
+            </header>
+            <div class="info-grid">
+            <article class="info-item" id="sigiriya">
+                <h3>Sigiriya</h3>
+                <p>Sigiriya is an ancient rock fortress located in the Matale District. It is famous for its historical importance, gardens and paintings.</p>
+                <a href="details-Sigiriya.html">View details</a>
+            </article>
+            <article class="info-item" id="ella">
+                <h3>Ella</h3>
+                <p>Ella is a beautiful destination in the hill country. It is popular for its mountains, waterfalls and scenic railway views.</p>
+                <a href="details-Ella.html">View details</a>
+            </article>
+            <article class="info-item" id="galle">
+                <h3>Galle Fort</h3>
+                <p>Galle Fort is a historical attraction located in southern Sri Lanka. It is famous for its colonial architecture and coastal beauty.</p>
+                <a href="details-Galle.html">View details</a>
+            </article>
+            <article class="info-item" id="mirissa">
+                <h3>Mirissa</h3>
+                <p>Mirissa is a popular coastal destination in southern Sri Lanka. It is known for its beautiful beaches and ocean views.</p>
+                <a href="details-mirissa.html">View details</a>
+            </article>
+            <article class="info-item" id="nuwara">
+                <h3>Nuwara Eliya</h3>
+                <p>Nuwara Eliya is known for its cool climate, tea plantations and beautiful green hills.</p>
+                <a href="details-Nuwara-Eliya.html">View details</a>
+            </article>
+            <article class="info-item" id="yala">
+                <h3>Yala National Park</h3>
+                <p>Yala National Park is famous for its wildlife, natural landscapes and biodiversity.</p>
+                <a href="details-Yala.html">View details</a>
+            </article>
+            <article class="info-item" id="anuradhapura">
+                <h3>Anuradhapura</h3>
+                <p>Anuradhapura is an ancient city famous for its historical monuments and religious places.</p>
+                <a href="details-Anuradhapura.html">View details</a>
+            </article>
+            <article class="info-item" id="kandy">
+                <h3>Kandy</h3>
+                <p>Kandy is a cultural city famous for its traditions and the Temple of the Sacred Tooth Relic.</p>
+                <a href="details-Kandy.html">View details</a>
+            </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer-placeholder"></div>
+<script src="JS/main.js" defer></script>
+<script src="JS/destination.js" defer></script>
+</body>
+</html>

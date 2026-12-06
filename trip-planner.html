@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner | IslandCompass</title>
+    <link rel="stylesheet" href="CSS/trip-planner.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/components.css">
+    <link rel="icon" type="image/png" href="assets/images/logo/islandcompass-icon.png">
+    
+</head>
+<body>
+<div id="site-header-placeholder"></div>
+    <section class="page-hero is-center" aria-labelledby="page-title">
+        <div class="page-hero-inner">
+            <h1 id="page-title">Plan Your Dream Journey</h1>
+            <p>Customize your Sri Lankan adventure based on your preferred destinations, dates, and budget.</p>
+        </div>
+    </section>
+    <main>
+        <div class="container">
+            <div class="card">
+                <div class="lable">
+                    <h2 class="section-title">Create Your Itinerary</h2>
+                    <p class="subtitle">Fill in your preferences below to generate a personalized travel plan.</p>
+                </div>
+                <div class="form">
+                    <form id="formTrip">
+                        <div class="destination">
+                            <label for="destination">Select Primary Destination</label>
+                            <select id="destination">
+                                <option value="">-- Choose a Destination --</option>
+                                <option value="Sigiriya">Sigiriya (Historical & Cultural)</option>
+                                <option value="Ella">Ella (Mountains & Hiking)</option>
+                                <option value="Galle">Galle Fort (Coastal & Heritage)</option>
+                                <option value="Mirissa">Mirissa (Beaches & Whale Watching)</option>
+                                <option value="Kandy">Kandy (Cultural & Religious)</option>
+                                <option value="Yala">Yala National Park (Wildlife Safari)</option>
+                                <option value="Nuwara Eliya">Nuwara Eliya (Tea Plantations & Hills)</option>
+                                <option value="Anuradhapura">Anuradhapura (Ancient Ruins)</option>  
+                            </select>
+                        </div>
+                        <div class="form_row">
+                            <div class="StartDate">
+                                <label for="startDate">Start Date</label>
+                                <input type="date" id="start" required>
+                            </div>
+                            <div class="EndDate">
+                                <label for="endDate">End Date</label>
+                                <input type="date" id="end" required>
+                            </div>
+                        </div>
+                        <div class="form_row">
+                            <div class="noTravellers">
+                                <label for="NoOfTravellers">No of Travellers</label>
+                                <input type="number" id="Travellers" min="1" max="20" value="2" required>
+                            </div>
+                            <div class="budget">
+                                <label for="budgetLevel">Estimated Budget Level</label>
+                                <select id="Budget" required>
+                                    <option value="Budget">Budget (LKR 15,000 - 24,000 / day)</option>
+                                    <option value="Mid-Range" selected>Mid-Range (LKR 30,000 - 54,000 / day)</option>
+                                    <option value="Luxury">Luxury (LKR 75,000+ / day)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button" id="tripGo">Generate Suggested Itinerary</button>
+                        <p id="tripMsg" role="alert" style="margin-top:.8rem;color:#b5392b;font-size:.9rem"></p>
+                    </form>
+                </div>
+
+            </div>
+            <div class="result_card" id="tripResult">
+                <img src="assets/images/backgrounds/map.jpg" alt="await">
+                <div class="result_text">
+                    <h2>Your Custom Plan Awaits</h2>
+                    <p>Select your destination, travel dates, and budget on the left to view a day-by-day suggested itinerary and cost estimate.</p>            </div>
+                </div>
+            </div>
+    </main>
+    <footer></footer>
+
+<div id="site-footer-placeholder"></div>
+<script src="JS/main.js" defer></script>
+<script src="JS/data.js" defer></script>
+<script src="JS/trip-planner.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+/* Explore Sri Lanka (experience cards with expandable lists) */
+.image-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.6rem; align-items: start; }
+.xcard { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 14px 34px rgba(11,25,51,.09); }
+.xcard img { width: 100%; height: 220px; object-fit: cover; }
+.xcard-body { padding: 1.5rem 1.6rem 1.7rem; display: grid; gap: .7rem; justify-items: start; }
+.xcard h2 { font-family: var(--heading-font); font-weight: 500; font-size: 1.45rem; line-height: 1.2; margin: 0; color: var(--navy); }
+.xcard p { margin: 0 0 .4rem; color: #4b5870; font-size: .96rem; }
+.experience-details { width: 100%; margin-top: .5rem; padding: 1.1rem 1.3rem; background: var(--mist); border-left: 4px solid var(--gold); border-radius: 10px; animation: expIn .35s var(--ease); }
+.experience-details[hidden] { display: none; }
+.experience-details h3 { margin: 0 0 .5rem; font-size: 1rem; color: var(--navy); }
+.experience-details ul { margin: 0; padding-left: 1.2rem; display: grid; gap: .35rem; color: #3b475c; }
+@keyframes expIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
