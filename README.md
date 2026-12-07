@@ -112,53 +112,27 @@ The website aims to provide a consistent visual experience across all pages and 
 ```text
 IslandCompass/
 │
-├── index.html
-├── destinations.html
-├── experiences.html
-├── trip-planner.html
-├── about.html
-├── contact.html
-│
-├── destination-details/
-│   ├── ella.html
-│   ├── sigiriya.html
-│   ├── galle.html
-│   ├── kandy.html
-│   └── mirissa.html
-│
+IslandCompass-main/
+├── assets/
+│   └── images/
+│       ├── backgrounds/
+│       ├── destinations/
+│       ├── experiences/
+│       └── logo/
 ├── components/
 │   ├── navbar.html
 │   └── footer.html
-│
-├── css/
+├── CSS/                # components.css (header, footer, page hero), ui.css (shared UI), one file per page
 │   ├── style.css
-│   ├── navbar.css
-│   ├── footer.css
-│   ├── home.css
-│   ├── destinations.css
-│   ├── destination-details.css
-│   ├── experiences.css
-│   ├── trip-planner.css
-│   └── about.css
-│
-├── js/
+│   ├── components.css
+│   └── page stylesheets...
+├── JS/
 │   ├── main.js
-│   ├── home.js
-│   ├── destinations.js
-│   ├── destination-details.js
-│   ├── experiences.js
-│   ├── trip-planner.js
-│   └── contact.js
-│
-├── assets/
-│   ├── images/
-│   │   ├── backgrounds/
-│   │   ├── destinations/
-│   │   ├── experiences/
-│   │   └── logo/
-│   │
-│   └── icons/
-│
+│   └── home.js
+├── index.html
+|
+└── other HTML pages...
+|
 └── README.md
 ```
 
