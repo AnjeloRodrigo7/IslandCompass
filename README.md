@@ -169,7 +169,7 @@ Make sure you have the following installed:
 Open your terminal and execute:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/IslandCompass.git
+git clone https://github.com/AnjeloRodrigo7/IslandCompass.git
 ```
 
 ### Step 2 – Navigate to the Project Directory
